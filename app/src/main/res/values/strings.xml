@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">xDrip Connector</string>
+    <string name="extension_name">xDrip Connector</string>
+    <string name="about">Add a Glucose field or the Glucose graph to a ride page to see glucose from xDrip+ on your phone.\n\nNot a medical device. Do not use it for treatment decisions.</string>
+    <string name="glucose_name">Glucose</string>
+    <string name="glucose_description">Glucose, trend, change and age from xDrip+</string>
+    <string name="glucose_color_name">Glucose (color)</string>
+    <string name="glucose_color_description">Glucose with the number colored for low, in range and high</string>
+    <string name="graph_name">Glucose graph</string>
+    <string name="graph_description">Glucose for the ride so far, or the last 3 hours. Best on a full page</string>
+    <string name="range_title">Color range (%1$s)</string>
+    <string name="low">Low</string>
+    <string name="high">High</string>
+    <string name="lower">Lower %1$s</string>
+    <string name="raise">Raise %1$s</string>
+    <string name="mgdl">mg/dL</string>
+    <string name="mmol">mmol/L</string>
+    <string name="close">Close</string>
+    <string name="connecting">Connecting…</string>
+    <string name="no_data">No data yet</string>
+    <string name="cant_reach_phone">Can\'t reach phone</string>
+    <string name="cant_reach_phone_short">No phone</string>
+    <string name="wifi_on">Wi-Fi on</string>
+    <string name="bad_response">xDrip error</string>
+</resources>

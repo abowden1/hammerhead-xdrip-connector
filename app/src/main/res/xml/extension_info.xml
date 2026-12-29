@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ExtensionInfo
+    displayName="@string/extension_name"
+    icon="@drawable/ic_glucose"
+    id="hammerhead-xdrip-connector"
+    scansDevices="false">
+    <DataType
+        description="@string/glucose_description"
+        displayName="@string/glucose_name"
+        graphical="true"
+        icon="@drawable/ic_glucose"
+        typeId="glucose" />
+    <DataType
+        description="@string/glucose_color_description"
+        displayName="@string/glucose_color_name"
+        graphical="true"
+        icon="@drawable/ic_glucose"
+        typeId="glucose-color" />
+    <DataType
+        description="@string/graph_description"
+        displayName="@string/graph_name"
+        graphical="true"
+        icon="@drawable/ic_glucose"
+        typeId="glucose-graph" />
+</ExtensionInfo>

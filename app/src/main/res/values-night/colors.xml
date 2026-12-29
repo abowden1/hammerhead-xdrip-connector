@@ -1,0 +1,9 @@
+<resources>
+    <color name="field_background">#000000</color>
+    <color name="field_text">#FFFFFF</color>
+    <color name="field_old">#9E9E9E</color>
+    <color name="field_warning">#FF8A80</color>
+    <color name="range_low">#FF5252</color>
+    <color name="range_ok">#66BB6A</color>
+    <color name="range_high">#FFB300</color>
+</resources>
